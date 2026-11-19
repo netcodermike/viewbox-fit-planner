@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "scale": 0.75,
+    "offset": [
+      0,
+      75
+    ],
+    "rendered": [
+      300,
+      150
+    ]
+  }
+}
