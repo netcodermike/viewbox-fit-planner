@@ -19,3 +19,7 @@ source and target hold positive width and height. contain fits all content; cove
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `cropPerSide`
+
+Show centered horizontal and vertical cropping per edge in target units. Contain mode returns two zeros. JSON input supports UTF-8 with or without a byte order mark.
